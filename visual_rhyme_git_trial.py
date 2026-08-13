@@ -4,6 +4,7 @@ from psychopy import visual, core, event, gui, data
 from psychopy.hardware import keyboard
 ###git trial line
 ###git help
+###git work
 try:
     from pylsl import StreamInfo, StreamOutlet
     lsl_available = True
